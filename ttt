@@ -1,0 +1,15 @@
+# print(":v")
+# tipos primitivos son alfa numerico, numerico entero, numerico decimal, (BOOL) 
+# python puede mutar o cambiar las variables 
+# declarar variable en python no dejar variables con valor basura 
+# otros lenguajes son altamente tipados por eso declarar variable de ser importante para empesar
+# para estar preparado para cambiar el lenguaje como java
+
+# Declaracion variables
+nom = "N/A"
+# Salida
+print("_________Ingreso de datos____________")
+# Entrada
+nom = input("Nombre: ")
+
+print("Hola! ", nom)
